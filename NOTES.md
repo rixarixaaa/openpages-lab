@@ -13,3 +13,5 @@
     - One single unified system
     - AI governance for overall risk management 
 
+OpenPages ecosystem architecture: 
+- OpenPages is the GRC engine on the very top; watsonx.governance sits right underneath as the console and ties AI factsheet with metadata, model inventory with list of models available, and OpenScale that is the OpenPages/governance health monitor
