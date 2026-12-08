@@ -3,15 +3,15 @@
 No peeking at notes. If you can answer these out loud, you own OpenPages. Check them off as you go. The ones you *can't* answer = your next thing to learn (that's the point).
 
 ## Foundations
-- [ ] What is OpenPages, in one sentence a non-technical exec would get?
-- [ ] How does watsonx.governance relate to OpenPages?
-- [ ] Name the 3 value props of OpenPages.
+- [x] What is OpenPages, in one sentence a non-technical exec would get?
+- [x] How does watsonx.governance relate to OpenPages?
+- [x] Name the 3 value props of OpenPages.
 
 ## Object Model
-- [ ] Name 4 object types and how they relate.
-- [ ] What 3 things decide which **view** a user sees?
-- [ ] How does a Custom ML Model "see" a record's data?
-- [ ] Why do picklist fields matter for AI suggestions?
+- [X] Name 4 object types and how they relate.
+- [X] What 3 things decide which **view** a user sees?
+- [X] How does a Custom ML Model "see" a record's data?
+- [X] Why do picklist fields matter for AI suggestions?
 
 ## AI in OpenPages ⭐
 - [ ] Walk the full click → answer → field flow of an AI button.
